@@ -458,7 +458,9 @@ footer nav a:hover { color: var(--cream); }
 .nf h1, .nf .nf-h { font-size: clamp(32px, 5vw, 52px); line-height: 1.08; letter-spacing: -0.02em; margin: 0 0 16px; }
 .nf .lead { color: var(--mist); font-size: clamp(17px, 2vw, 20px); margin: 0 auto 28px; max-width: 40ch; }
 .nf .cta-row { justify-content: center; }
-.nf a.store { text-decoration: none; }
+a.store { text-decoration: none; }
+a.store:hover { filter: brightness(1.05); }
+a.store:focus-visible { outline: 3px solid var(--cream, #F4EBD9); outline-offset: 3px; }
 .nf-help { margin: 22px 0 0; }
 .nf-help a { color: var(--mist); }
 .js.nf-de [data-nf="en"], .js.nf-en [data-nf="de"] { display: none; }
