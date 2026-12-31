@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>
+(function () {
+  var here = "en", other = "/ratgeber/einschlaftricks/", pref = null;
+  try {
+    var chosen = new URLSearchParams(location.search).get("lang");
+    if (chosen === "de" || chosen === "en") {
+      pref = chosen;
+      try { localStorage.setItem("lang", chosen); } catch (e) {}
+      history.replaceState(null, "", location.pathname + location.hash);
+    } else {
+      try { pref = localStorage.getItem("lang"); } catch (e) {}
+    }
+    if (pref !== "de" && pref !== "en") {
+      if (/bot|crawl|spider|slurp|facebookexternalhit|whatsapp|preview/i.test(navigator.userAgent)) return;
+      var first = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+      pref = /^de(-|$)/i.test(first) ? "de" : "en";
+    }
+    if (pref !== here) location.replace(other + location.hash);
+  } catch (e) {}
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>10 Bedtime Tricks for Kids, Ranked by the Evidence</title>
+<meta name="description" content="Warm milk, white noise, weighted blankets, a fixed bedtime: which bedtime tricks have been studied in children, and which hardly at all? Ten tips, sorted, with sources.">
+<meta name="theme-color" content="#0B1029">
+<meta property="og:title" content="10 Bedtime Tricks for Kids, Ranked by the Evidence">
+<meta property="og:description" content="Warm milk, white noise, weighted blankets, a fixed bedtime: which bedtime tricks have been studied in children, and which hardly at all? Ten tips, sorted, with sources.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mondstunde">
+<meta property="og:url" content="https://mondstunde.com/en/guides/bedtime-tricks/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://mondstunde.com/assets/og-en.jpg?v=6f2187a0">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mondstunde: bedtime stories made just for your child – two iPhones showing the app">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://mondstunde.com/en/guides/bedtime-tricks/">
+<link rel="alternate" hreflang="de" href="https://mondstunde.com/ratgeber/einschlaftricks/">
+<link rel="alternate" hreflang="en" href="https://mondstunde.com/en/guides/bedtime-tricks/">
+<link rel="alternate" hreflang="x-default" href="https://mondstunde.com/en/guides/bedtime-tricks/">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css?v=b6f5a199">
+<link rel="stylesheet" href="/assets/ratgeber/ratgeber.css?v=90e2d7e5">
+<script src="/assets/ratgeber/ratgeber.js?v=f9b8360b" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="/en/"><img src="/assets/zeichen.png" alt="" width="34" height="34">Mondstunde</a>
+    <nav aria-label="Hauptmenü"><a href="/en/#listen" class="wide">Listen</a><a href="/en/#why-mondstunde" class="wide">Why Mondstunde</a><a href="/en/#how-it-works" class="wide">How it works</a><a href="/en/#pricing" class="wide">Pricing</a><a href="/en/support/" class="wide">Help</a><a href="/ratgeber/einschlaftricks/?lang=de" class="lang">Deutsch</a></nav>
+  </div>
+</header>
+<main>
+
+<article class="wrap doc guide">
+  <p class="g-crumb"><a href="/en/guides/">Guides</a></p>
+  <h1>10 bedtime tricks for kids, ranked by the evidence</h1>
+  <p class="g-lead">Which tricks have been tested in children, and which almost only in babies or grown-ups? We read studies on ten well-known tips and sorted them.</p>
+  <p class="g-date">As of December 31, 2026</p>
+  <div class="summary">
+  <h2>The short version</h2>
+  <p><strong>The two best tested in children are a fixed bedtime and a simple bedtime routine.</strong> Both cost nothing.</p>
+  <p>Tiring them out and weighted blankets: small or mixed results. Noise machines, a warm bath, magnesium, mouth tape and warm milk have hardly been tested in children, mostly in babies or adults. For OK-to-wake clocks, we found no study.</p>
+  <p>The order shows <strong>how well each trick has been studied in children</strong>. It doesn’t show how strongly it works: nobody has compared the ten head to head.</p>
+</div>
+
+<h2>The evidence board</h2>
+<ul class="board">
+  <li class="top"><p class="row-name">Best tested in children</p><ul class="tricks">
+    <li><a href="#bedtime"><img src="/assets/ratgeber/einschlaftricks/wecker.webp?v=bc9feac6" alt="" width="72" height="72">Fixed bedtime</a></li>
+    <li><a href="#routine"><img src="/assets/ratgeber/einschlaftricks/ritual.webp?v=c1658958" alt="" width="72" height="72">Bedtime routine</a></li></ul></li>
+  <li><p class="row-name">Small or mixed results in children</p><ul class="tricks">
+    <li><a href="#tire-out"><img src="/assets/ratgeber/einschlaftricks/ball.webp?v=9dfe7b2e" alt="" width="72" height="72">Tiring them out</a></li>
+    <li><a href="#weighted-blanket"><img src="/assets/ratgeber/einschlaftricks/decke.webp?v=6f5adcb5" alt="" width="72" height="72">Weighted blanket</a></li></ul></li>
+  <li><p class="row-name">Hardly tested in children</p><ul class="tricks">
+    <li><a href="#noise-machine"><img src="/assets/ratgeber/einschlaftricks/rauschen.webp?v=c4156587" alt="" width="72" height="72">Noise machine</a></li>
+    <li><a href="#bath"><img src="/assets/ratgeber/einschlaftricks/ente.webp?v=031b7254" alt="" width="72" height="72">Warm bath</a></li>
+    <li><a href="#magnesium"><img src="/assets/ratgeber/einschlaftricks/dose.webp?v=674e7373" alt="" width="72" height="72">Magnesium</a></li>
+    <li><a href="#mouth-tape"><img src="/assets/ratgeber/einschlaftricks/pflaster.webp?v=658e8aea" alt="" width="72" height="72">Mouth tape</a></li>
+    <li><a href="#milk"><img src="/assets/ratgeber/einschlaftricks/milch.webp?v=2ef43d7e" alt="" width="72" height="72">Warm milk</a></li></ul></li>
+  <li><p class="row-name">No study in children found</p><ul class="tricks">
+    <li><a href="#wake-up-light"><img src="/assets/ratgeber/einschlaftricks/lichtwecker.webp?v=ee520ac9" alt="" width="72" height="72">OK-to-wake clock</a></li></ul></li>
+</ul>
+
+<h2>Best tested in children</h2>
+
+<div class="trick" id="bedtime"><img src="/assets/ratgeber/einschlaftricks/wecker.webp?v=bc9feac6" alt="" width="84" height="84" loading="lazy">
+  <h3>A fixed bedtime</h3>
+  <p>A British study followed 10,230 children up to age seven. Irregular bedtimes went along with more behavior problems. Children whose bedtimes became regular tended to improve.<sup><a href="#q1">1</a></sup> That is an observation, not an experiment.</p>
+  <p>In a small trial in Montreal, children aged seven to eleven were asked to sleep an hour longer for five nights. They managed about 27 minutes. Teachers who didn’t know this then rated them a little less moody and restless. Only 17 children were in that group.<sup><a href="#q2">2</a></sup></p>
+  <p>Both studies looked at daytime behavior. Neither tested whether a fixed bedtime helps children fall asleep faster.</p>
+  <p class="tonight"><strong>Tonight:</strong> Pick a time that works on most school nights. A late one on the weekend is no big deal.</p>
+</div>
+
+<div class="trick" id="routine"><img src="/assets/ratgeber/einschlaftricks/ritual.webp?v=c1658958" alt="" width="84" height="84" loading="lazy">
+  <h3>A bedtime routine</h3>
+  <p>In a study with toddlers from 18 months to three years, families did the same routine every night for two weeks: bath, lotion, something quiet, lights out. All the mothers had said their child had a sleep problem. By their mothers’ reports, night wakings fell from 1.3 to 0.6 a night. In the comparison group they barely changed.<sup><a href="#q3">3</a></sup></p>
+  <p>An online survey in 13 countries included 2,586 preschoolers. When a child had a routine every night, 15 percent of mothers reported a sleep problem. With no routine, it was 39 percent.<sup><a href="#q4">4</a></sup> A survey like this can’t show that the routine alone made the difference.</p>
+  <p>Good to know: both studies share a lead researcher, and both were paid for by a company that makes baby bath products, whose employees also co-wrote them. And fewer than half of the preschoolers in the survey really had a routine every night. If yours is patchy, you’re in good company.</p>
+  <p class="tonight"><strong>Tonight:</strong> America’s pediatricians give this example: brush, book, bed.<sup><a href="#q5">5</a></sup> That’s a good place to start.</p>
+</div>
+
+<h2>Small or mixed results in children</h2>
+
+<div class="trick" id="tire-out"><img src="/assets/ratgeber/einschlaftricks/ball.webp?v=9dfe7b2e" alt="" width="84" height="84" loading="lazy">
+  <h3>Tiring them out</h3>
+  <p>In New Zealand, 519 seven-year-olds wore a motion sensor for one day and one night. The typical child took 26 minutes to fall asleep. Children who sat more during the day took slightly longer: about three minutes per hour of sitting.<sup><a href="#q6">6</a></sup></p>
+  <p>A review of 47 studies with children aged three to 13 found almost no link between being active and sleep, across all the measures. Only very vigorous activity showed a weak one.<sup><a href="#q7">7</a></sup></p>
+  <p class="tonight"><strong>Tonight:</strong> Exercise is good for children in many ways. If yours still lies awake for half an hour after a wild day, that may simply be normal.</p>
+</div>
+
+<div class="trick" id="weighted-blanket"><img src="/assets/ratgeber/einschlaftricks/decke.webp?v=6f5adcb5" alt="" width="84" height="84" loading="lazy">
+  <h3>Weighted blanket</h3>
+  <p>In a British study, 67 autistic children and teens aged five to 16 with severe sleep problems spent two weeks each under a weighted blanket and under a normal one that looked the same. Children and parents preferred the weighted one. The wrist sensor saw no difference in how long they slept.<sup><a href="#q8">8</a></sup></p>
+  <p>In Sweden, children with ADHD and sleep problems (six to 14 years, 85 analyzed) slept just under eight minutes longer a night on average than with a lighter blanket. They didn’t fall asleep any faster.<sup><a href="#q9">9</a></sup> A US study of 30 adopted children aged six to 15 found no difference.<sup><a href="#q10">10</a></sup></p>
+  <p class="tonight"><strong>Important:</strong> Not for babies. America’s pediatricians advise against it in the first year.<sup><a href="#q11">11</a></sup> After that too, a child must always be able to get the blanket off alone. In the US in 2022, two girls aged four and six suffocated after getting inside the cover of a children’s weighted blanket.<sup><a href="#q12">12</a></sup> One NHS children’s service in England says: only under supervision, and not overnight.<sup><a href="#q13">13</a></sup> Ask your pediatrician first.</p>
+</div>
+
+<h2>Hardly tested in children</h2>
+
+<div class="trick" id="noise-machine"><img src="/assets/ratgeber/einschlaftricks/rauschen.webp?v=c4156587" alt="" width="84" height="84" loading="lazy">
+  <h3>Noise machine</h3>
+  <p>In London in 1990, 16 of 20 newborns fell asleep within five minutes with white noise, and five of 20 without it. Sleep was judged by eye.<sup><a href="#q14">14</a></sup> The babies were two to seven days old. That says little about a preschooler.</p>
+  <p>In 2014, a team in Toronto measured 14 machines made for babies at full volume. About a foot away, every one was above the limit recommended for hospital nurseries.<sup><a href="#q15">15</a></sup></p>
+  <p class="tonight"><strong>If you use one:</strong> turn it down, keep it as far from the bed as you can, and don’t leave it on all night.<sup><a href="#q16">16</a></sup></p>
+</div>
+
+<div class="trick" id="bath"><img src="/assets/ratgeber/einschlaftricks/ente.webp?v=031b7254" alt="" width="84" height="84" loading="lazy">
+  <h3>Warm bath</h3>
+  <p>In a review of 17 studies, a warm bath or shower one to two hours before bed helped people fall asleep a little faster.<sup><a href="#q17">17</a></sup> In a trial with eleven youth soccer players, showering helped too.<sup><a href="#q18">18</a></sup> In younger children, we only found the bath as one part of a whole routine.</p>
+  <p class="tonight"><strong>Tonight:</strong> If you both enjoy it, make it part of the routine. It doesn’t have to be every day.</p>
+</div>
+
+<div class="trick" id="magnesium"><img src="/assets/ratgeber/einschlaftricks/dose.webp?v=674e7373" alt="" width="84" height="84" loading="lazy">
+  <h3>Magnesium</h3>
+  <p>The review we read found three small trials with 151 older adults in total. They fell asleep 17 minutes faster on average, but the authors rate the quality of the evidence as low to very low.<sup><a href="#q19">19</a></sup> In children, we only found a mix with other nutrients, tested without a comparison group.<sup><a href="#q20">20</a></sup></p>
+  <p class="tonight"><strong>Tonight:</strong> Don’t give any on your own. Whether your child needs a supplement is a question for the pediatrician.</p>
+</div>
+
+<div class="trick" id="mouth-tape"><img src="/assets/ratgeber/einschlaftricks/pflaster.webp?v=658e8aea" alt="" width="84" height="84" loading="lazy">
+  <h3>Mouth tape</h3>
+  <p>Ten studies, all in adults, all of poor quality. Four of them warn of a risk of suffocation if the nose is blocked.<sup><a href="#q21">21</a></sup></p>
+  <p class="tonight"><strong>Tonight:</strong> Not something for a child’s bedroom. If your child often snores or breathes through the mouth at night, have the pediatrician take a look.</p>
+</div>
+
+<div class="trick" id="milk"><img src="/assets/ratgeber/einschlaftricks/milch.webp?v=2ef43d7e" alt="" width="84" height="84" loading="lazy">
+  <h3>Warm milk</h3>
+  <p>A 2020 review gathered 14 studies on milk and sleep, most of them in adults.<sup><a href="#q22">22</a></sup> We know of two trials that gave children milk drinks in the evening, one of them with five- and six-year-olds.<sup><a href="#q23">23</a></sup><sup><a href="#q24">24</a></sup> Both only compared different milk drinks with each other. So whether milk works better than no milk, we don’t know.</p>
+  <p class="tonight"><strong>Tonight:</strong> Britain’s health service, the NHS, has a tip for under-fives who say they’re hungry at night: a bowl of cereal and milk before bed, then brush their teeth.<sup><a href="#q25">25</a></sup></p>
+</div>
+
+<h2>No study in children found</h2>
+
+<div class="trick" id="wake-up-light"><img src="/assets/ratgeber/einschlaftricks/lichtwecker.webp?v=ee520ac9" alt="" width="84" height="84" loading="lazy">
+  <h3>OK-to-wake clock</h3>
+  <p>One color for “stay in bed”, another for “you can get up now”. We found no study on the device itself, only makers’ pages and advice without data. Our search wasn’t exhaustive.</p>
+  <p>Something similar for the evening has been tested, and it’s made of paper: the bedtime pass, a card your child can trade for one last visit. In a small trial with 19 children aged three to six, those with a card called out and left their room less often. Part of the method was that parents stopped responding once the card was used.<sup><a href="#q26">26</a></sup></p>
+  <p class="tonight"><strong>Tonight:</strong> Making a card costs nothing, and you can try it right away.</p>
+</div>
+
+<h2>How we sorted them</h2>
+<ul>
+  <li>At the top is what has been tested <strong>in children</strong>, in larger or several studies. At the bottom is what we found nothing on.</li>
+  <li>The top row doesn’t mean “best at getting children to sleep”. The studies on a fixed bedtime looked at daytime behavior.</li>
+  <li>For ten papers (Kelly, Gringras, Cifre, Hugh, Haghayegh, Whitworth-Turner, Huss, Sekartini, Jalilolghadr, Moore) we could only read the summary. There we stick to what it says.</li>
+  <li>“No study found” doesn’t mean “doesn’t help”. It only means nobody has tested it properly, or we missed it. Do you know a study that’s missing? <a href="/en/contact/">Tell us</a>.</li>
+</ul>
+
+<div class="g-own">
+  <p><strong>Who is writing this:</strong> We make Mondstunde, our own app for bedtime stories. Reading aloud fits well into a bedtime routine, but none of the studies here tested our app. A library book does the job just as well.</p>
+  <p>An earlier version of this review is a video on our YouTube channel: <a href="https://youtu.be/FTN4UnKoa34" rel="noopener">“10 Bedtime Tricks for Kids, Ranked by the Evidence”</a>. This page is more precise: in the video, warm milk still sits under “no studies in children”. We only found the two small trials afterwards.</p>
+</div>
+
+<h2>When to get help</h2>
+<p>If your child’s sleep stays hard for weeks, or you’re worried, talk to your pediatrician. This page is no substitute for medical advice.</p>
+
+  <section class="g-sources"><h2>Sources</h2><ol><li id="q1">Kelly Y., Kelly J., Sacker A. (2013). Changes in bedtime schedules and behavioral difficulties in 7 year old children. Pediatrics 132(5):e1184–e1193. <a href="https://doi.org/10.1542/peds.2013-1906" rel="noopener">doi.org/10.1542/peds.2013-1906</a></li><li id="q2">Gruber R. et al. (2012). Impact of sleep extension and restriction on children’s emotional lability and impulsivity. Pediatrics 130(5):e1155–e1161. <a href="https://doi.org/10.1542/peds.2012-0564" rel="noopener">doi.org/10.1542/peds.2012-0564</a></li><li id="q3">Mindell J.A. et al. (2009). A nightly bedtime routine: impact on sleep in young children and maternal mood. Sleep 32(5):599–606. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2675894/" rel="noopener">PMC2675894</a></li><li id="q4">Mindell J.A. et al. (2015). Bedtime routines for young children: a dose-dependent association with sleep outcomes. Sleep 38(5):717–722. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4402657/" rel="noopener">PMC4402657</a></li><li id="q5">American Academy of Pediatrics, HealthyChildren.org: Healthy Sleep Habits: How Many Hours Does Your Child Need? <a href="https://www.healthychildren.org/English/healthy-living/sleep/Pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx" rel="noopener">healthychildren.org</a></li><li id="q6">Nixon G.M. et al. (2009). Falling asleep: the determinants of sleep latency. Archives of Disease in Childhood 94(9):686–689. <a href="https://doi.org/10.1136/adc.2009.157453" rel="noopener">doi.org/10.1136/adc.2009.157453</a></li><li id="q7">Antczak D. et al. (2020). Physical activity and sleep are inconsistently related in healthy children: a systematic review and meta-analysis. Sleep Medicine Reviews 51:101278. <a href="https://doi.org/10.1016/j.smrv.2020.101278" rel="noopener">doi.org/10.1016/j.smrv.2020.101278</a></li><li id="q8">Gringras P. et al. (2014). Weighted blankets and sleep in autistic children: a randomized controlled trial. Pediatrics 134(2):298–306. <a href="https://doi.org/10.1542/peds.2013-4285" rel="noopener">doi.org/10.1542/peds.2013-4285</a></li><li id="q9">Lönn M. et al. (2024). The efficacy of weighted blankets for sleep in children with attention-deficit/hyperactivity disorder: a randomized controlled crossover trial. Journal of Sleep Research 33(2):e13990. <a href="https://doi.org/10.1111/jsr.13990" rel="noopener">doi.org/10.1111/jsr.13990</a></li><li id="q10">Cifre A.B. et al. (2024). Do weighted blankets improve sleep among children with a history of maltreatment? A randomized controlled crossover trial. Journal of Clinical Sleep Medicine 20(9):1405–1413. <a href="https://pubmed.ncbi.nlm.nih.gov/38607244/" rel="noopener">pubmed.ncbi.nlm.nih.gov/38607244</a></li><li id="q11">American Academy of Pediatrics (2022). Sleep-Related Infant Deaths: Updated 2022 Recommendations. Pediatrics 150(1):e2022057990. <a href="https://doi.org/10.1542/peds.2022-057990" rel="noopener">doi.org/10.1542/peds.2022-057990</a></li><li id="q12">U.S. Consumer Product Safety Commission (22.12.2022 / Dec 22, 2022). Target Recalls Children’s Pillowfort Weighted Blankets Due to Asphyxiation Hazard; Two Fatalities Reported. <a href="https://www.cpsc.gov/Recalls/2023/Target-Recalls-Childrens-Pillowfort-Weighted-Blankets-Due-to-Asphyxiation-Hazard-Two-Fatalities-Reported" rel="noopener">cpsc.gov</a></li><li id="q13">Somerset NHS Foundation Trust: Guidance on the use of weighted blankets. <a href="https://www.somersetft.nhs.uk/children-and-young-peoples-therapy-service/guidance-on-the-use-of-weighted-blankets/" rel="noopener">somersetft.nhs.uk</a></li><li id="q14">Spencer J.A. et al. (1990). White noise and sleep induction. Archives of Disease in Childhood 65(1):135–137. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1792397/" rel="noopener">PMC1792397</a></li><li id="q15">Hugh S.C. et al. (2014). Infant sleep machines and hazardous sound pressure levels. Pediatrics 133(4):677–681. <a href="https://doi.org/10.1542/peds.2013-3617" rel="noopener">doi.org/10.1542/peds.2013-3617</a></li><li id="q16">American Academy of Pediatrics: Noise (Promoting Healthy Environments for Children). <a href="https://www.aap.org/en/patient-care/environmental-health/promoting-healthy-environments-for-children/noise/" rel="noopener">aap.org</a></li><li id="q17">Haghayegh S. et al. (2019). Before-bedtime passive body heating by warm shower or bath to improve sleep: a systematic review and meta-analysis. Sleep Medicine Reviews 46:124–135. <a href="https://doi.org/10.1016/j.smrv.2019.04.008" rel="noopener">doi.org/10.1016/j.smrv.2019.04.008</a></li><li id="q18">Whitworth-Turner C. et al. (2017). A shower before bedtime may improve the sleep onset latency of youth soccer players. European Journal of Sport Science 17(9):1119–1128. <a href="https://pubmed.ncbi.nlm.nih.gov/28691581/" rel="noopener">pubmed.ncbi.nlm.nih.gov/28691581</a></li><li id="q19">Mah J., Pitre T. (2021). Oral magnesium supplementation for insomnia in older adults: a systematic review and meta-analysis. BMC Complementary Medicine and Therapies 21:125. <a href="https://doi.org/10.1186/s12906-021-03297-z" rel="noopener">doi.org/10.1186/s12906-021-03297-z</a></li><li id="q20">Huss M., Völp A., Stauss-Grabo M. (2010). Supplementation of polyunsaturated fatty acids, magnesium and zinc in children seeking medical advice for attention-deficit/hyperactivity problems: an observational cohort study. Lipids in Health and Disease 9:105. <a href="https://pubmed.ncbi.nlm.nih.gov/20868469/" rel="noopener">pubmed.ncbi.nlm.nih.gov/20868469</a></li><li id="q21">Rhee J. et al. (2025). Breaking social media fads and uncovering the safety and efficacy of mouth taping in patients with mouth breathing, sleep disordered breathing, or obstructive sleep apnea: a systematic review. PLoS One 20(5):e0323643. <a href="https://doi.org/10.1371/journal.pone.0323643" rel="noopener">doi.org/10.1371/journal.pone.0323643</a></li><li id="q22">Komada Y. et al. (2020). The effects of milk and dairy products on sleep: a systematic review. International Journal of Environmental Research and Public Health 17(24):9440. <a href="https://doi.org/10.3390/ijerph17249440" rel="noopener">doi.org/10.3390/ijerph17249440</a></li><li id="q23">Sekartini R. et al. (2018). An evening milk drink can affect word recall in Indonesian children with decreased sleep efficiency: a randomized controlled trial. Nutritional Neuroscience 21(8):546–555. <a href="https://pubmed.ncbi.nlm.nih.gov/28511588/" rel="noopener">pubmed.ncbi.nlm.nih.gov/28511588</a></li><li id="q24">Jalilolghadr S. et al. (2011). Effect of low and high glycaemic index drink on sleep pattern in children. Journal of the Pakistan Medical Association 61(6):533–536. <a href="https://pubmed.ncbi.nlm.nih.gov/22204204/" rel="noopener">pubmed.ncbi.nlm.nih.gov/22204204</a></li><li id="q25">NHS: Sleep and young children. <a href="https://www.nhs.uk/baby/health/sleep-and-young-children/" rel="noopener">nhs.uk</a></li><li id="q26">Moore B.A. et al. (2007). Brief report: evaluating the Bedtime Pass Program for child resistance to bedtime. Journal of Pediatric Psychology 32(3):283–287. <a href="https://pubmed.ncbi.nlm.nih.gov/16899650/" rel="noopener">pubmed.ncbi.nlm.nih.gov/16899650</a></li></ol></section>
+  
+</article>
+
+</main>
+<footer>
+  <div class="wrap foot">
+    <a class="brand small" href="/en/"><img src="/assets/zeichen.png" alt="" width="26" height="26">Mondstunde</a>
+    <nav aria-label="Rechtliches"><a href="/en/guides/">Guides</a><a href="/en/support/">Help</a><a href="/en/contact/">Contact</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/legal-notice/">Legal notice</a><a href="/ratgeber/einschlaftricks/?lang=de">Deutsch</a></nav>
+    <span class="copy">© 2026 Mondstunde · <a href="mailto:hallo@mondstunde.com">hallo@mondstunde.com</a></span>
+  </div>
+</footer>
+</body>
+</html>
