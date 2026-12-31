@@ -55,6 +55,41 @@
 .g-samples strong { display: flex; align-items: center; gap: 10px; color: var(--gold); }
 .g-samples p { margin: 6px 0 0; }
 
+/* Geschichte mit dem Namen des Kindes */
+.name-story { margin: 28px 0 0; }
+.name-form { background: var(--card); border: 1px solid rgba(245, 215, 122, 0.6); border-radius: 22px; padding: 20px 22px; margin: 0 0 18px; }
+.name-form[hidden], .name-bar[hidden], .name-story .print[hidden] { display: none; }
+.name-form label { display: block; font-weight: 700; font-size: 20px; margin: 0 0 10px; }
+.name-form input { width: 100%; max-width: 380px; min-height: 52px; padding: 10px 16px; font: inherit; font-size: 20px; font-weight: 600; color: var(--cream); background: var(--night-deep); border: 1px solid var(--line); border-radius: 14px; }
+.name-form input::placeholder { color: var(--mist); opacity: .6; font-weight: 500; }
+.name-form input:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.guide .name-form p { color: var(--mist); font-size: 15px; margin: 10px 0 0; }
+.name-bar { margin: 0 0 14px; }
+.name-bar .level-tabs { margin: 0; }
+.name-bar .level-tabs button { font-size: 16px; padding: 11px 16px; min-height: 44px; }
+.name-story .print { font: inherit; font-size: 15px; font-weight: 600; min-height: 44px; padding: 8px 16px; color: var(--cream); background: none; border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
+.name-story .print:hover { border-color: rgba(245, 215, 122, 0.5); }
+.name-status { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+.name-story .player { margin: 0 0 20px; }
+.name-story .player h3 { margin-top: 2px; font-size: clamp(23px, 2.6vw, 28px); overflow-wrap: anywhere; }
+.name-story .story-text p, .name-story .story-text p:hover { max-width: none; font-size: 19px; line-height: 1.7; color: var(--cream); cursor: auto; }
+.name-story .story-text .child { color: var(--gold); }
+@media (max-width: 640px) {
+  .name-bar .level-tabs { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; }
+  .name-bar .level-tabs button { font-size: 14px; padding: 10px 6px; justify-content: center; }
+}
+@media print {
+  html:has(.name-story) { color-scheme: light; background: #fff !important; }
+  body:has(.name-story) > :not(main), .guide:has(.name-story) > :not(.name-story), .name-form, .name-bar, .name-status, .name-story .print, .name-story .player-world, .name-story .player-meta { display: none !important; }
+  body:has(.name-story), body:has(.name-story) * { color: #000 !important; background: none !important; border-color: transparent !important; box-shadow: none !important; }
+  body:has(.name-story)::before, body:has(.name-story)::after { display: none !important; }
+  .name-story, .name-story .player { margin: 0; padding: 0; border: 0; overflow: visible; }
+  .name-story .story-text { margin: 0; padding: 0; border: 0; }
+  .name-story .story-text p { padding: 0; margin-left: 0; border: 0; }
+  .name-story .player h3 { font-size: 22pt; margin: 0 0 12pt; }
+  .name-story .story-text p { font-size: 12.5pt; line-height: 1.5; break-inside: avoid; }
+}
+
 /* Tabellen mit klebender erster Spalte */
 .guide .table-wrap { margin: 20px 0 8px; border: 1px solid var(--line); border-radius: 18px; background: rgba(29, 37, 80, 0.55); -webkit-overflow-scrolling: touch; }
 .guide .table-wrap table { margin: 0; }

@@ -1,5 +1,5 @@
 // Sprachstufen umschalten und vorlesen (Seite „Eine Geschichte, drei Sprachstufen“). Ohne JavaScript stehen alle drei
-// Fassungen untereinander. Ton lädt erst beim ersten Tippen.
+// Fassungen untereinander. Ton lädt erst beim ersten Tippen. Darunter: der Name des Kindes in fertigen Geschichten.
 (function () {
   "use strict";
   document.querySelectorAll(".levels").forEach(function (box) {
@@ -55,5 +55,57 @@
         });
       });
     });
+  });
+})();
+
+// Name des Kindes in die Geschichten einsetzen. Alles passiert auf dieser Seite: Der Name wird nicht gespeichert, nicht
+// gesendet und steht nicht in der Adresse.
+(function () {
+  "use strict";
+  document.querySelectorAll(".name-story").forEach(function (box) {
+    var sample = box.dataset.sample;
+    var form = box.querySelector(".name-form"), input = form.querySelector("input"), status = box.querySelector(".name-status");
+    var buttons = Array.from(box.querySelectorAll(".level-tabs button")), stories = Array.from(box.querySelectorAll(".player"));
+    var children = Array.from(box.querySelectorAll(".child")), friends = Array.from(box.querySelectorAll(".friend"));
+
+    // Nur Buchstaben, Leerzeichen, Bindestrich, Apostroph und Punkt; klein oder ganz groß getippte Namen bekommen große Anfänge.
+    function clean(text) {
+      var name = text.normalize("NFC").replace(/['‘`´]/g, "’").replace(/[^\p{L}\p{M} ’.-]/gu, "").replace(/\s+/g, " ").replace(/^[\s’.-]+|[\s’.-]+$/g, "");
+      if (name.length > 2 && name === name.toLocaleUpperCase()) name = name.toLocaleLowerCase();
+      if (name === name.toLocaleLowerCase()) name = name.replace(/(^|[ .-])(\p{L})/gu, function (m, before, letter) { return before + letter.toLocaleUpperCase(); });
+      return name;
+    }
+    // Grober Klang eines Namens: Rike und Rieke, Matz und Mats, Jonny und Joni gelten als gleich.
+    function sound(name) {
+      return name.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replace(/ph/g, "f").replace(/ck|c/g, "k").replace(/tz|z/g, "ts")
+        .replace(/ie|y/g, "i").replace(/([aeiou])h/g, "$1").replace(/(.)\1+/g, "$1");
+    }
+    // Heißt das Kind (auch mit einem Teil des Doppelnamens) wie eine Figur, bekommt die Figur ihren Ersatznamen.
+    function write() {
+      var name = clean(input.value) || sample, parts = name.split(/[ -]+/).map(sound);
+      children.forEach(function (el) { el.textContent = name; });
+      friends.forEach(function (el) {
+        var friend = parts.includes(sound(el.dataset.name)) ? el.dataset.other : el.dataset.name;
+        el.textContent = friend + ("s" in el.dataset ? "’s" : "");
+      });
+    }
+    function current() { return stories.find(function (s) { return !s.hidden; }); }
+    function announce() { status.textContent = box.dataset.status.replace("{title}", current().querySelector("h3").textContent); }
+    function show(id) {
+      buttons.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.story === id)); });
+      stories.forEach(function (s) { s.hidden = s.dataset.story !== id; });
+    }
+
+    buttons.forEach(function (b) { b.addEventListener("click", function () { show(b.dataset.story); announce(); }); });
+    input.addEventListener("input", write);
+    input.addEventListener("change", announce);
+    form.addEventListener("submit", function (e) { e.preventDefault(); input.blur(); current().scrollIntoView({ behavior: "smooth", block: "start" }); });
+    var print = box.querySelector(".print");
+    print.addEventListener("click", function () { window.print(); });
+    print.hidden = false;
+    form.hidden = false;
+    box.querySelector(".name-bar").hidden = false;
+    write();
+    show("1");
   });
 })();
